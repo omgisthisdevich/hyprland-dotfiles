@@ -3,6 +3,7 @@ import Quickshell
 import QtQuick.Layouts
 
 import qs.reusable as Rs
+import qs.themes
 
 Item {
     id: root

@@ -1,5 +1,6 @@
 import QtQuick
-import qs
+
+import qs.themes
 
 Text {
     color: Theme.text

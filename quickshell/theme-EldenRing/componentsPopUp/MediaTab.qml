@@ -2,6 +2,8 @@ import QtQuick
 import QtQuick.Layouts
 import Quickshell
 import Quickshell.Services.Mpris
+
+import qs.themes
 import qs.reusable as Rs
 
 Item {

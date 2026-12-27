@@ -20,17 +20,17 @@ ShellRoot {
                 anchors.fill: parent
             }
 
-            LeftPanel {
+            PanelLeft {
                 anchors.left: parent.left
                 anchors.verticalCenter: parent.verticalCenter
             }
 
-            MiddlePanel {
+            PanelMiddle {
                 anchors.horizontalCenter: parent.horizontalCenter
                 anchors.verticalCenter: parent.verticalCenter
             }
 
-            RightPanel{
+            PanelRight{
                 anchors.right: parent.right
                 anchors.verticalCenter: parent.verticalCenter
 

@@ -1,6 +1,6 @@
 import QtQuick
 import QtQuick.Effects
-import qs
+import qs.themes
 
 ERButton {
     id: glowButton

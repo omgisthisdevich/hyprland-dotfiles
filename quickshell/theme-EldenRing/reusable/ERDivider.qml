@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 
-import qs 
+import qs.themes
 
 RowLayout{
     spacing: 15
