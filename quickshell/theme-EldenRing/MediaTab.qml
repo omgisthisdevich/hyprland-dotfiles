@@ -27,11 +27,14 @@ Item {
         anchors.fill: parent
         spacing: Theme.padding
 
-        Image {
-            Layout.preferredWidth: 128
-            Layout.preferredHeight: 128
-            source: root.player?.trackArtUrl ?? ""
-            fillMode: Image.PreserveAspectCrop
+        Rs.ERFrame{
+            Layout.preferredWidth: 120 
+            Layout.preferredHeight: 120 
+            Image {
+                anchors.fill: parent
+                source: root.player?.trackArtUrl ?? ""
+                fillMode: Image.PreserveAspectCrop
+            }
         }
 
         ColumnLayout {
@@ -139,8 +142,8 @@ Item {
         }
 
         AnimatedImage {
-            Layout.preferredWidth: 200
-            Layout.preferredHeight: 200
+            Layout.preferredWidth: 150
+            Layout.preferredHeight: 150
             source: Theme.mascotImg
             fillMode: Image.PreserveAspectFit
 
