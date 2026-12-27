@@ -1,0 +1,19 @@
+{
+  "colors": {
+    "accent": "#6644ff",
+    "accentBright": "",
+    "accentDim": "",
+    "textOnAccent": "#f3efff",
+    "background": "#0d0b14",
+    "surface": "#181426",
+    "borderOuter": "#4a3a8a",
+    "borderInner": "#2a2347",
+    "text": "#e8e3ff",
+    "textMuted": "#a79fcf",
+    "textDim": "#7d75a8",
+    "hp": "#a63a32",
+    "fp": "#3f6aa8",
+    "stamina": "#5f8a3a",
+    "danger": "#d85a30"
+  }
+}

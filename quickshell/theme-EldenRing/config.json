@@ -1,0 +1,26 @@
+{
+  "theme": "gold",
+  "fonts": {
+    "heading": "EB Garamond",
+    "body": "EB Garamond",
+    "icon": "Symbols Nerd Font Mono",
+    "headingSpacing": 1.5,
+    "headingCaps": true
+  },
+  "sizes": {
+    "caption": 14,
+    "small": 16,
+    "body": 18,
+    "tab": 20,
+    "title": 26,
+    "icon": 28
+  },
+  "shape": {
+    "radius": 3,
+    "borderWidth": 1,
+    "frameGap": 5,
+    "padding": 24,
+    "spacing": 12
+  },
+  "mascotImg": "static/rev-NR.gif"
+}
