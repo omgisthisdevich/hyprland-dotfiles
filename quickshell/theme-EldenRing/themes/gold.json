@@ -4,16 +4,17 @@
     "accentBright": "",
     "accentDim": "",
     "textOnAccent": "#0f0c09",
-    "background": "#0f0c09",
+    "background": "#14130f",
     "surface": "#1c1610",
     "borderOuter": "#6b5a33",
     "borderInner": "#3a3022",
     "text": "#efe2b8",
     "textMuted": "#a8976b",
     "textDim": "#8a7a55",
-    "hp": "#a63a32",
-    "fp": "#3f6aa8",
-    "stamina": "#5f8a3a",
+    "gpu": "#a63a32",
+    "cpu": "#a6aaaa",
+    "ram": "#3f6aa8",
+    "disk": "#5f8a3a",
     "danger": "#d85a30"
   }
 }

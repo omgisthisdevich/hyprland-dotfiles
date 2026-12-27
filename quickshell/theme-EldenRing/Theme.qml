@@ -54,8 +54,6 @@ Singleton {
         JsonAdapter {
             id: t
 
-
-
             property JsonObject colors: JsonObject {
                 property string accent: "#c9a95c"
                 property string accentBright: ""
@@ -68,9 +66,10 @@ Singleton {
                 property string text: "#efe2b8"
                 property string textMuted: "#a8976b"
                 property string textDim: "#8a7a55"
-                property string hp: "#a63a32"
-                property string fp: "#3f6aa8"
-                property string stamina: "#5f8a3a"
+                property string gpu: "#a63a32"
+                property string cpu: "#a6aaaa"
+                property string ram: "#3f6aa8"
+                property string disk: "#5f8a3a"
                 property string danger: "#d85a30"
 
             }
@@ -88,9 +87,10 @@ Singleton {
     readonly property color text: t.colors.text
     readonly property color textMuted: t.colors.textMuted
     readonly property color textDim: t.colors.textDim
-    readonly property color hp: t.colors.hp
-    readonly property color fp: t.colors.fp
-    readonly property color stamina: t.colors.stamina
+    readonly property color gpu: t.colors.gpu
+    readonly property color cpu: t.colors.cpu
+    readonly property color ram: t.colors.ram
+    readonly property color disk: t.colors.disk
     readonly property color danger: t.colors.danger
 
     readonly property string fontHeading: config.fonts.heading

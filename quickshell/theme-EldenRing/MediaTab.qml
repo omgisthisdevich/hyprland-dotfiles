@@ -101,10 +101,11 @@ Item {
             }
 
             RowLayout {
-                spacing: Theme.padding
+                spacing: 50 // Theme.padding
+                Layout.alignment: Qt.AlignHCenter
 
                 Rs.ERLabel {
-                    text: "󰒮"
+                    text: "󰼨"
                     color: Theme.accent
                     font.family: Theme.fontIcon
                     font.pixelSize: Theme.sizeIcon
@@ -116,7 +117,7 @@ Item {
                 }
 
                 Rs.ERLabel {
-                    text: root.player?.isPlaying ? "󰏤" : "󰐊"
+                    text: root.player?.isPlaying ? "" : ""
                     color: Theme.accentBright
                     font.family: Theme.fontIcon
                     font.pixelSize: Theme.sizeIcon
@@ -128,7 +129,7 @@ Item {
                 }
 
                 Rs.ERLabel {
-                    text: "󰒭"
+                    text: "󰼧"
                     color: Theme.accent
                     font.family: Theme.fontIcon
                     font.pixelSize: Theme.sizeIcon

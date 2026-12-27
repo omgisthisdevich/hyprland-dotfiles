@@ -54,6 +54,7 @@ ShellRoot {
                             Rs.ERLabel {
                                 anchors.horizontalCenter: parent.horizontalCenter
                                 text: "󰝤"
+                                font.pixelSize: 10
                                 rotation: 45
                                 opacity: win.current === tab.index ? 1 : 0
                             }
@@ -73,12 +74,17 @@ ShellRoot {
                     Layout.fillHeight: true
                     currentIndex: win.current
 
-
+                    PerformanceTab {
+                        anchors.fill: parent
+                        anchors.margins: 24
+                    }
 
                     MediaTab {
                         anchors.fill: parent
                         anchors.margins: 24
                     }
+
+                    
 
 
                     Item { Text { anchors.centerIn: parent; text: "Performance";  }}
