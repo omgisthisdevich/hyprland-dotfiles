@@ -1,4 +1,6 @@
 import QtQuick
+import Quickshell
+
 import qs
 import qs.reusable as Rs
 
@@ -40,10 +42,16 @@ Row {
 
     Divider {}
 
-    Rs.ERLabel {
+    Rs.ERButton {
         anchors.verticalCenter: parent.verticalCenter
         text: "󰣇"
-        font.pixelSize: 30
+        textSize: 30
+        onClicked: Quickshell.execDetached([
+            "sh", "-c",
+            `qs kill -p "$1" || qs -p "$1"`, "sh",
+            Quickshell.shellPath("popUp.qml")
+        ])   
+
     }
 
     Divider { flipped: true }

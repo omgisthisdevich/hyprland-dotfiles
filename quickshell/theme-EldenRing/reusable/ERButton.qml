@@ -11,6 +11,7 @@ Item {
     property bool hasFrame: false
     property int horizontalPadding: 16
     property int verticalPadding: 8
+    property int textSize: 0
     readonly property bool hovered: mouse.containsMouse
 
     signal clicked()
@@ -33,7 +34,7 @@ Item {
         text: root.text
         color: root.active ? Theme.accentBright : root.hovered ? Theme.accent : Theme.textDim
         font.family: Theme.fontHeading
-        font.pixelSize: Theme.sizeTab
+        font.pixelSize: root.textSize > 0 ? root.textSize : Theme.sizeTab 
         font.capitalization: Theme.headingCaps ? Font.AllUppercase : Font.MixedCase
         font.letterSpacing: Theme.headingSpacing
     }
